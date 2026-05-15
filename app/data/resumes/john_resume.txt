@@ -1,0 +1,3 @@
+John is a Frontend Developer with 4 years of experience.
+He has worked with React, JavaScript, TypeScript, HTML, CSS.
+He has also used AWS for deployment.

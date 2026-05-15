@@ -1,0 +1,2 @@
+We are looking for a Frontend Developer with React, JavaScript,
+TypeScript and 3+ years of experience. AWS is nice to have.

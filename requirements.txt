@@ -1,0 +1,6 @@
+langgraph
+streamlit
+python-dotenv
+pandas
+numpy
+scikit-learn
